@@ -22,7 +22,7 @@ jobs:
 
       - name: Find and unzip project
         run: |
-          ZIP=$(find . -name "ChilAnti-Android-Project*.zip" | head -n 1)
+          ZIP=$(find . -name "ChilAnti*.zip" | head -n 1)
           echo "Found zip: $ZIP"
           mkdir -p /tmp/proj
           unzip -q "$ZIP" -d /tmp/proj
